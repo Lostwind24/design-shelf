@@ -1,3 +1,22 @@
+# Design Shelf
+
+A shared, project-independent library of website design systems for AI-assisted UI design.
+
+**134 design specifications · 11 categories · verified 2026-12-03**
+
+- [Browse the complete local catalog](CATALOG.md)
+- [Agent instructions and invocation rules](AGENTS.md)
+- [Original design specifications](design-md/)
+- [Upstream project](https://github.com/VoltAgent/awesome-design-md) · [MIT license](LICENSE)
+
+## Quick start
+
+Tell your agent to use this repository: `design: Apple`, `design: Linear + Vercel`, `design: recommend`, or `design: list`. In a fresh context, provide the repository URL or add the cross-project rule from AGENTS.md to your project. Read the actual DESIGN.md before applying the style. These are community analyses, not official brand guidelines.
+
+The original upstream README follows unchanged below; its collection may link to external pages and omit some local files. Use CATALOG.md for verified local links.
+
+---
+
 
 <a href="https://github.com/VoltAgent/voltagent">
      <img width="1500"  alt="claude-skills" src="https://cdn.voltagent.dev/awesome-repo/logo.json.svg" />
